@@ -362,7 +362,3 @@ O acesso foi confirmado. A saída também revela a versão exata do serviço, **
 - [Metasploitable 2 — Guia de exploração (Rapid7)](https://docs.rapid7.com/metasploit/metasploitable-2-exploitability-guide/)
 - [OWASP — Blocking Brute Force Attacks](https://owasp.org/www-community/controls/Blocking_Brute_Force_Attacks)
 - [MITRE ATT&CK T1110 — Brute Force](https://attack.mitre.org/techniques/T1110/)
-
----
-
-👤 **Autor:** _Seu Nome_ — [LinkedIn](https://linkedin.com/in/seu-perfil) · [DIO](https://www.dio.me/users/seu-usuario)
